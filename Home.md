@@ -1,3 +1,7 @@
+# Ham's Keyboard Project​
+
+![](http://i.imgur.com/jD4Ss3Z.jpg)
+
 ## TLDR; I'm trying to come up with a keyboard layout that is logical and shareable for new players.
 
 ### Problem
